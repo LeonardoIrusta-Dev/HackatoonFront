@@ -1,0 +1,35 @@
+<div class="contenedor">
+
+  <button class="btn" (click)="mostrarForm = true" *ngIf="!mostrarForm">
+    Registrar visita
+  </button>
+
+  <form *ngIf="mostrarForm" [formGroup]="form" class="form-grid">
+
+    <div class="form-group">
+      <label>Nombre visitante</label>
+      <input type="text" formControlName="nombre">
+    </div>
+
+    <div class="form-group">
+      <label>Documento</label>
+      <input type="text" formControlName="documento">
+    </div>
+
+    <div class="form-group">
+      <label>Motivo</label>
+      <input type="text" formControlName="motivo">
+    </div>
+
+    <div class="form-group">
+      <label>Mail</label>
+      <input type="text" formControlName="observaciones">
+    </div>
+
+    <button class="btn-guardar" type="submit">
+      Guardar
+    </button>
+
+  </form>
+
+</div>

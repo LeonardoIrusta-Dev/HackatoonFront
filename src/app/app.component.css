@@ -1,0 +1,23 @@
+.form-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+mat-form-field {
+  width: 100%; /* OBLIGATORIO PARA RESPONSIVE */
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Celular */
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

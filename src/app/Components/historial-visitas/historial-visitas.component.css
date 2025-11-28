@@ -1,0 +1,24 @@
+    .contenedor {
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+      border: 1px solid #dcdcdc;
+      margin-top: 24px;
+    }
+
+    .titulo {
+      color: #476EAE;
+      font-weight: 600;
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    .tabla {
+      width: 100%;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    @media (max-width: 600px) {
+      .titulo { font-size: 1.2rem; }
+    }
